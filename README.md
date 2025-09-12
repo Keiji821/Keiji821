@@ -2,7 +2,7 @@
 
 #### My current projects 
 
-• [Stellar](https://github.com/Keiji821/Stellar) **(Termux OS)**
+• [Stellar](https://github.com/Keiji821/Stellar) **(Termux Suite)**
 
 #
 
