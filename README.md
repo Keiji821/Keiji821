@@ -17,8 +17,8 @@
 
 > My skills
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,javascript,nodejs,c,bash" alt="Tools"/>
-  <img src="https://skillicons.dev/icons?i=git,cloudflare,linux,kali,ubuntu" alt="Tools"/>
+  <img src="https://skillicons.dev/icons?i=python,nodejs,c,bash" alt="Tools"/>
+  <img src="https://skillicons.dev/icons?i=git,cloudflare,linux" alt="Tools"/>
 </p>
 
 > My most used languages 
@@ -34,7 +34,7 @@
 
 > My contacts
 <p align="center">
-  <a href="https://discord.com/users/983476283491110932">
+  <a href="https://discord.com/users/602625057017036803">
 <img src="https://img.shields.io/badge/Discord-Keiji-%235865F2?style=for-the-badge&logo=discord&logoColor=white">
   </a>
 </p>
