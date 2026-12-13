@@ -33,4 +33,7 @@ Building tools for linux and exploring code boundaries.
   <a href="https://discord.com/users/602625057017036803">
     <img src="https://img.shields.io/badge/Discord-Keiji-%235865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
   </a>
+  <a href="mailto:keiji821@proton.me">
+    <img src="https://img.shields.io/badge/ProtonMail-keiji821-%236D4AFF?style=for-the-badge&logo=protonmail&logoColor=white" alt="ProtonMail"/>
+  </a>
 </div>
