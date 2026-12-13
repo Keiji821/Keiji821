@@ -1,34 +1,42 @@
-`👏` I'm Keiji, a free-time programmer who does what he loves and plays with systems. I'm fascinated by programming and networks, as well as the universe.
+# Hi, I'm Keiji
 
-#### My current projects 
+> Free-time programmer fascinated by systems, networks, and the universe.  
+> Building tools for Termux and exploring code boundaries.
 
-• [Stellar](https://github.com/Keiji821/Stellar) **(Termux Suite)**
+---
 
-#
+### 🛠 Current Projects
 
-> My statistics
-<p align="center">
+- **[Stellar](https://github.com/Keiji821/Stellar)** – *Termux Suite for system management and automation*
+
+---
+
+### 📊 Statistics
+
+<div align="center">
   <a href="https://github.com/Keiji821">
     <img src="https://github-widgetbox.vercel.app/api/profile?username=Keiji821&data=followers,repositories,stars,commits&theme=viridescent" alt="Github WidgetBox"/>
   </a>
-</p>
+</div>
 
-> My skills
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,nodejs,c,bash" alt="Tools"/>
-  <img src="https://skillicons.dev/icons?i=git,cloudflare,linux" alt="Tools"/>
-</p>
+### 💻 Tech Stack
 
-> My activity 
-<p align="center">
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,nodejs,c,bash,git,linux,cloudflare&theme=light" alt="Skills"/>
+</div>
+
+### 📈 Activity
+
+<div align="center">
   <a href="https://github.com/Keiji821">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Keiji821&theme=github-compact&color=57ff8c&line=57ff8c&point=57ff8c&area_color=57ff8c" alt="Github activity graph"/>
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Keiji821&theme=github-compact&color=57ff8c&line=57ff8c&point=57ff8c&area_color=57ff8c" alt="Activity Graph"/>
   </a>
-</p>
+</div>
 
-> My contacts
-<p align="center">
+### 🔗 Contact
+
+<div align="center">
   <a href="https://discord.com/users/602625057017036803">
-<img src="https://img.shields.io/badge/Discord-Keiji-%235865F2?style=for-the-badge&logo=discord&logoColor=white">
+    <img src="https://img.shields.io/badge/Discord-Keiji-%235865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
   </a>
-</p>
+</div>
