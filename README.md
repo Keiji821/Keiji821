@@ -1,9 +1,9 @@
 Free-time programmer fascinated by systems, networks, and the universe.  
-Building tools for Termux and exploring code boundaries.
+Building tools for linux and exploring code boundaries.
 
 #### Current Projects
 
-**[Stellar](https://github.com/Keiji821/Stellar)** – Termux Suite for system management and automation
+**[Stellar](https://github.com/Keiji821/Stellar)** – Termux and terminal suite for system management and automation
 
 ## Statistics
 
