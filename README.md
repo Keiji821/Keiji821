@@ -23,7 +23,7 @@ Building tools for Termux and exploring code boundaries.
 
 <div align="center">
   <a href="https://github.com/Keiji821">
-    <img src="https://github-readme-stats.vercel.app/api?username=Keiji821&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=57ff8c&text_color=c9d1d9&icon_color=57ff8c"/>
+    <img src="https://ghchart.rshah.org/57ff8c/Keiji821" alt="Contributions Chart"/>
   </a>
 </div>
 
