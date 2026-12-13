@@ -13,13 +13,13 @@ Building tools for Termux and exploring code boundaries.
   </a>
 </div>
 
-## Tech Stack
+### Tech Stack
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=python,nodejs,c,bash,git,linux,cloudflare&theme=light" alt="Skills"/>
 </div>
 
-## Activity
+### Activity
 
 <div align="center">
   <a href="https://github.com/Keiji821">
@@ -27,7 +27,7 @@ Building tools for Termux and exploring code boundaries.
   </a>
 </div>
 
-## Contact
+### Contact
 
 <div align="center">
   <a href="https://discord.com/users/602625057017036803">
