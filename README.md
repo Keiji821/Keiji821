@@ -1,5 +1,3 @@
-# Keiji
-
 > Free-time programmer fascinated by systems, networks, and the universe.  
 > Building tools for Termux and exploring code boundaries.
 
