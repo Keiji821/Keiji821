@@ -5,7 +5,7 @@ Building tools for linux and exploring code boundaries.
 
 > **[Stellar](https://github.com/Keiji821/Stellar)** - Termux and terminal suite
 
-## Statistics
+### Statistics
 
 <div align="center">
   <a href="https://github.com/Keiji821">
